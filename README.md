@@ -35,5 +35,5 @@ notes/
 
 - Hario V60 Neo 02
 - One scale and one server, so I brew one cup at a time
-- Grinder: not noted
+- Comandante C40 MK4 with Red Clix
 - Usual recipe: [Hyangcho's two pours](notes/recipes.md)
