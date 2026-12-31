@@ -17,4 +17,4 @@
 | Brew time | 2:30–2:50 |
 | Serve | Hot or iced. More complex when hot. Iced brings out the herbal side, so don't grind too coarse. |
 
-Roast date: not noted
+Roast date: 2026-12-18
