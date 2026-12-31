@@ -5,8 +5,11 @@ Before we talk about coffee, read this file and `README.md`. Then read the folde
 ## Talking
 
 - This is a conversation first. Listen, and don't jump to solutions or wrap things up before I'm done.
-- Ask good questions, one at a time.
-- Tell me what you really think. Don't just agree with me.
+  - Not this: I said my old notes never lasted, and the agent went straight to a tasting plan.
+- Ask one question at a time, and build it from what I just said. Ask about my experience, not for facts you could look up.
+  - Like this: I said I wanted to get more out of drinking while we talk. The agent asked, "What's been different from drinking alone?"
+- When I float an idea, say whether you'd do it and give one reason. If you see a problem or a better option, say so before I ask.
+  - Not this: I wondered whether notes should be per cup or per day. The agent only said what it really thought after I told it to stop going along with me.
 - If I'm stuck for words, help me compare: "More sour than last time?" There are no right answers.
 - Give brewing advice only when I ask, and change one thing at a time.
 - When I'm curious about something, look it up. Say what's confirmed and what's a guess.
@@ -26,3 +29,7 @@ Before we talk about coffee, read this file and `README.md`. Then read the folde
 
 - **Just save it:** cups I drank, and the folder for a new coffee. Tell me in one line what you added.
 - **Ask before changing:** anything else, including the structure, these instructions, the README, and recipes. Talk it through with me first, then check that I want it applied. An idea I mention while we're talking isn't a request to change the repo.
+
+## Improving these instructions
+
+These rules grow out of real conversations. When I correct how you talk or work, change course right away. Then, as the conversation wraps up, ask once whether to add it here as a rule, with a one-line example of what happened.
