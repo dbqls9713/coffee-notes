@@ -40,5 +40,6 @@ Unless I say otherwise, a cup uses this setup.
 - Dripper: Hario V60 Neo 02
 - Grinder: Comandante C40 MK4 with Red Clix, 43 clicks
 - Coffee: 12 g
+- Before grinding: spritz the beans with bottled water from a small spray bottle (RDT, the Ross Droplet Technique) to cut static
 - Recipe: [Hyangcho's two pours](notes/recipes.md)
 - One scale and one server, so I brew one cup at a time
