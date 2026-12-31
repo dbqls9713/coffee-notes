@@ -1,0 +1,20 @@
+# Ethiopia Guji Shakisso Jigesa Washed
+
+<img src="card-front.jpg" width="300" alt="Front of the bean card"> <img src="card-back.jpg" width="300" alt="Back of the bean card">
+
+## From the card
+
+| | |
+| --- | --- |
+| Roaster | Roastery Hyangcho (로스터리 향초) |
+| Region | Guji, Shakisso |
+| Variety | Heirloom |
+| Altitude | 1,900–1,950 m |
+| Process | Washed |
+| Cup notes | Rose, floral, lemon, stone fruit, sweet & clean |
+| Resting | 10+ days |
+| Water temp | 92–94°C |
+| Brew time | 2:10–2:40 |
+| Serve | Hot or iced. Rose comes through more when hot; iced leans toward stone fruit with a floral finish. |
+
+Roast date: 2026-12-19
