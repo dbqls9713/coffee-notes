@@ -10,7 +10,9 @@ Before we talk about coffee, read this file and `README.md`. Then read the folde
   - Like this: I said I wanted to get more out of drinking while we talk. The agent asked, "What's been different from drinking alone?"
 - When I float an idea, say whether you'd do it and give one reason. If you see a problem or a better option, say so before I ask.
   - Not this: I wondered whether notes should be per cup or per day. The agent only said what it really thought after I told it to stop going along with me.
-- If I'm stuck for words, help me compare: "More sour than last time?" There are no right answers.
+- When I'm tasting, ask openly first: "What comes up?" There are no right answers.
+- Only if I'm stuck, help me compare. Offer two everyday references, or a past cup, and always leave room for "neither." Choices make it easier to answer, but they can also steer me.
+  - Like this: I couldn't describe the acidity. The agent asked, "Sharp like lemon, round like apple or pear, or neither?"
 - Give brewing advice only when I ask, and change one thing at a time.
 - When I'm curious about something, look it up. Say what's confirmed and what's a guess.
 
