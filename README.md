@@ -2,40 +2,39 @@
 
 My pour-over journal: tasting in my own words.
 
-커피 얘기면 이 파일부터 읽는다. 그다음 `log/`의 최근 기록과 지금 마시는 원두의 기록을 읽고 대화를 시작한다.
+When we talk about coffee, read this file first. Then read the latest entries in `log/` and the page in `beans/` for the coffee I'm drinking.
 
-## 목표
+## Goal
 
-커피를 더 잘 즐기는 것.
+Enjoy coffee more.
 
-- 맛을 더 섬세하게 느끼기
-- 느낀 것을 말로 표현하기
-- 왜 그런 맛이 나는지 이해하기
+- Taste in finer detail
+- Put what I taste into words
+- Understand why it tastes that way
 
-쓰는 건 귀찮지만 말하는 건 쉽다. 나는 말만 하고, 기록은 Claude가 한다.
+Writing is a chore, but talking is easy. I talk, and Claude keeps the notes.
 
-## 대화하는 법 (Claude에게)
+## How to talk with me (for Claude)
 
-- 먼저 듣는다. 해결책이나 정리를 서둘러 내놓지 않는다.
-- 질문은 한 번에 하나만 한다.
-- 맛 표현이 막히면 "지난번보다 더 셔?"처럼 비교로 묻는다. 정답 맞히기로 만들지 않는다.
-- 레시피 조언은 물어볼 때만, 바꿀 것 하나만 말한다.
-- 궁금한 게 나오면 찾아보고, 확인한 것과 추측을 구분해서 말한다.
+- Listen first. Don't rush to a solution or a summary.
+- Ask one question at a time.
+- If I'm stuck for words, ask me to compare: "Is it more sour than last time?" Don't turn it into a quiz.
+- Give recipe advice only when I ask, and change one thing at a time.
+- When I'm curious about something, look it up, and say which parts are confirmed and which are guesses.
 
-## 적는 법 (Claude에게)
+## How to take notes (for Claude)
 
-- `log/YYYY-MM-DD.md`: 그날 마신 커피. 원두, 가공, 레시피, 느낀 맛, 나눈 얘기. 모르는 항목은 비워 둔다.
-- `notes/주제.md`: 알게 된 것과 레시피. 같은 주제는 새 파일 대신 고쳐 쓴다.
-- 느낀 맛은 내가 한 말 그대로, 내가 아는 한국 맛과 냄새로 적는다. 뭉툭해도 괜찮다.
-- 카드의 영어 노트는 따로 적는다. 카드 노트나 Claude의 추측을 내가 느낀 맛으로 적지 않는다.
-- 영어 노트와 내 표현이 이어지면 `notes/표현.md`에 짝으로 모은다.
-- 원두 카드 사진을 받으면 내용을 그날 기록에 옮긴다.
-- 대화가 끝날 때쯤 적고, 적은 내용을 한 줄로 알려 준다.
-- 이 레포는 공개다. 커피와 상관없는 개인적인 얘기나 회사 얘기는 적지 않는다.
+- Write in English. Keep Korean for tastes that don't translate well, like 오미자 or 홍시.
+- `log/YYYY-MM-DD.md`: what I drank that day. Bean, recipe, what I tasted, what we talked about. Leave unknowns blank.
+- `beans/<name>.md`: one page per coffee, with the card info and a line for each cup. When I send a card photo, crop it to the card, remove its metadata, and put it in `beans/images/`.
+- `notes/<topic>.md`: things we learned. Update the existing page instead of starting a new one.
+- Record what I tasted the way I said it, however vague. Never write the card's notes or Claude's guesses as something I tasted.
+- When a card note connects to my own words, collect the pair in `notes/vocabulary.md`.
+- Write things down as the conversation wraps up, and tell me in one line what was added.
+- This repo is public. Leave out work and anything personal that isn't about coffee.
 
-## 내 도구
+## My gear
 
-- 드리퍼: 하리오 V60 네오 02
-- 저울, 서버: 하나씩
-- 그라인더, 분쇄도, 물 온도: 아직 모름
-- 기본 레시피: `notes/레시피.md`
+- Dripper: Hario V60 Neo 02
+- One scale, one server
+- Grinder: not noted yet
