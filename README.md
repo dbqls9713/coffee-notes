@@ -31,9 +31,14 @@ notes/
 
 `N` is the cup number that day, counted across all coffees.
 
-## My gear
+## My setup
 
-- Hario V60 Neo 02
+### At work
+
+Unless I say otherwise, a cup uses this setup.
+
+- Dripper: Hario V60 Neo 02
+- Grinder: Comandante C40 MK4 with Red Clix, 43 clicks
+- Coffee: 12 g
+- Recipe: [Hyangcho's two pours](notes/recipes.md)
 - One scale and one server, so I brew one cup at a time
-- Comandante C40 MK4 with Red Clix
-- Usual recipe: [Hyangcho's two pours](notes/recipes.md)
