@@ -18,7 +18,3 @@
 | Serve | Hot or iced. Rose comes through more when hot; iced leans toward stone fruit with a floral finish. |
 
 Roast date: 2026-12-19
-
-## My cups
-
-- [2026-12-31](../../log/2026-12-31.md): 80 g + 120 g. Couldn't find the rose.
