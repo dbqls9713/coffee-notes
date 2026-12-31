@@ -27,8 +27,13 @@ Before we talk about coffee, read this file and `README.md`. Then read the folde
 
 ## When to ask first
 
-- **Just save it:** cups I drank, and the folder for a new coffee. Tell me in one line what you added.
+- **Just add it to the pull request:** cups I drank, and the folder for a new coffee. Tell me in one line what you added.
 - **Ask before changing:** anything else, including the structure, these instructions, the README, and recipes. Talk it through with me first, then check that I want it applied. An idea I mention while we're talking isn't a request to change the repo.
+
+## Saving to the repo
+
+- Never push to `main`. Put everything from one conversation on one branch, in one pull request.
+- As the conversation wraps up, send me the link. I review it and decide when it's merged.
 
 ## Improving these instructions
 
