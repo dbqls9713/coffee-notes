@@ -37,4 +37,5 @@ Writing is a chore, but talking is easy. I talk, and Claude keeps the notes.
 
 - Dripper: Hario V60 Neo 02
 - One scale, one server
+- Usual recipe: `notes/recipes.md`
 - Grinder: not noted yet
