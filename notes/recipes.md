@@ -20,4 +20,4 @@ Hyangcho wrote this for the Neo **01**. Mine is the 02, so the timing may differ
 
 A bean card can call for something different. For example, the Guji Shakisso card says 92–94°C and 2:10–2:40.
 
-Source: "Hario V60 Neo 01", Roastery Hyangcho's Naver blog, 2026-01-05
+Source: ["Hario V60 Neo 01"](https://blog.naver.com/hyangcho123/224134300296), Roastery Hyangcho's Naver blog, 2026-01-05
