@@ -15,4 +15,4 @@
 
 The card doesn't give resting days, water temperature, or brew time.
 
-Roast date: 2026-12-18
+Roast date: 2026-12-19
